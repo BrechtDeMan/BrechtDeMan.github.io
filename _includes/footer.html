@@ -11,26 +11,12 @@
 
       <div class="footer-col footer-col-2">
         <table>
-          {% if site.twitter_username %}
-            <tr>
-              <td>
-                <a href="https://twitter.com/{{ site.twitter_username }}">
-                  <i class="fa fa-twitter"></i>
-                </a>
-              </td>
-              <td>
-                <a href="https://twitter.com/{{ site.twitter_username }}">
-                  Twitter
-                </a>
-              </td>
-            </tr>
-          {% endif %}
           
           {% if site.instagram_username %}
             <tr>
               <td>
                 <a href="https://www.instagram.com/{{ site.instagram_username }}">
-                  <i class="fa fa-instagram"></i>
+                  <i class="fa-brands fa-instagram"></i>
                 </a>
               </td>
               <td>
@@ -45,7 +31,7 @@
               <tr>
                 <td>
                   <a href="https://linkedin.com/in/{{ site.linkedin_username }}">
-                    <i class="fa fa-linkedin"></i> 
+                    <i class="fa-brands fa-linkedin"></i> 
                   </a>
                 </td>
                 <td>
@@ -60,7 +46,7 @@
               <tr>
                 <td>
                   <a href="https://github.com/{{ site.github_username }}">
-                    <i class="fa fa-github"></i> 
+                    <i class="fa-brands fa-github"></i> 
                   </a>
                 </td>
                 <td>
@@ -74,38 +60,38 @@
           {% if site.stackoverflow_username %}
               <tr>
                 <td>
-                  <a href="http://stackoverflow.com/users/{{ site.stackoverflow_username }}">
-                    <i class="fa fa-stack-overflow"></i> 
+                  <a href="https://stackoverflow.com/users/{{ site.stackoverflow_username }}">
+                    <i class="fa-brands fa-stack-overflow"></i> 
                   </a>
                 </td>
                 <td>
-                  <a href="http://stackoverflow.com/users/{{ site.stackoverflow_username }}">
+                  <a href="https://stackoverflow.com/users/{{ site.stackoverflow_username }}">
                     Stack Overflow
                   </a>
                 </td>
               </tr>
           {% endif %}
 
-          {% if site.facebook_username %}
-              <tr>
-                <td>
-                  <a href="https://www.facebook.com/{{ site.facebook_username }}">
-                    <i class="fa fa-facebook"></i> 
-                  </a>
-                </td>
-                <td>
-                  <a href="https://www.facebook.com/{{ site.facebook_username }}">
-                    Facebook
-                  </a>
-                </td>
-              </tr>
+          {% if site.twitter_username %}
+            <tr>
+              <td>
+                <a href="https://x.com/{{ site.twitter_username }}">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </td>
+              <td>
+                <a href="https://x.com/{{ site.twitter_username }}">
+                  X
+                </a>
+              </td>
+            </tr>
           {% endif %}
 
           {% if site.scholar_username %}
               <tr>
                 <td>
                   <a href="https://scholar.google.com/citations?user={{ site.scholar_username }}">
-                    <i class="fa fa-google"></i> 
+                    <i class="fa-brands fa-google-scholar"></i> 
                   </a>
                 </td>
                 <td>
@@ -122,7 +108,7 @@
         <p>
           {{ site.description }}
           <br />
-          <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
+          <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/80x15.png" /></a>
           <br />
           <a href="https://github.com/BrechtDeMan/BrechtDeMan.github.io">View website source on Github</a>
         </p>

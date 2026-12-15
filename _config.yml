@@ -10,21 +10,19 @@ timezone: Europe/Brussels
 
 # Site settings
 title: Brecht De Man
-email: b.deman@qmul.ac.uk
 description: > # this means to ignore newlines until "baseurl:"
   Welcome to the personal website of Brecht De Man, audio researcher, 
   developer, recording engineer and musician. 
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "http://www.brechtdeman.com" # the base hostname & protocol for your site
-twitter_username: BrechtDeMan
-instagram_username: BogglebangAudio
+url: "https://www.brechtdeman.com" # the base hostname & protocol for your site
+twitter_username: BrechtDeMan # X (formerly Twitter)
+instagram_username: BrechtDeMan
 github_username:  BrechtDeMan
 stackoverflow_username: 3193542/brechtdeman
 linkedin_username: BrechtDeMan
-facebook_username: BrechtDeMan
 scholar_username: 3ndnho0AAAAJ
 paginate: 5
-gems: 
+plugins:
 - jekyll-paginate
 - jekyll-redirect-from
 paginate_path: "/blog/page:num"
