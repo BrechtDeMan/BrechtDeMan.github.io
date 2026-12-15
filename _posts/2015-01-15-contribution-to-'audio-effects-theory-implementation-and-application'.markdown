@@ -25,7 +25,7 @@ The characteristic curves correspond largely with those in the book, and are bas
 The independence of distortion amount from input level was confirmed in a listening test.   
 The paper associated with this implementation can be found here:  
 
-[Brecht De Man](/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Adaptive control of amplitude distortion effects](http://www.aes.org/e-lib/browse.cfm?elib=17118),” 53rd Conference of the Audio Engineering Society, January 2014\. [[pdf](http://www.eecs.qmul.ac.uk/~josh/documents/DeMan%20Reiss%20-%20AES53.pdf) &#124; [BibTeX](/publications/BibTeX-txt/aes53.txt) &#124; [poster](/publications/posters/aes53poster.pdf)]	
+[Brecht De Man](/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Adaptive control of amplitude distortion effects](http://www.aes.org/e-lib/browse.cfm?elib=17118),” 53rd Conference of the Audio Engineering Society, January 2014\. [[pdf](https://joshreiss.github.io/documents/2014/DeMan%20Reiss%20-%20AES53.pdf) &#124; [BibTeX](/publications/BibTeX-txt/aes53.txt) &#124; [poster](/publications/posters/aes53poster.pdf)]	
 
 or in the [Publications](/publications.html) section on this website.   
 

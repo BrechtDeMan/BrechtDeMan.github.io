@@ -53,7 +53,7 @@ PS: Kudos to the [DREAMS project](http://www.dreams-itn.eu) for using the Oxford
 
 <br>
 
-<span id="ref1">[1]</span> [Brecht De Man](/), [Brett Leonard](http://www.blpaudio.com), [Richard King](http://www.rkrecording.com) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[An analysis and evaluation of audio features for multitrack music mixtures](http://www.terasoft.com.tw/conf/ismir2014/proceedings/T025_293_Paper.pdf),” 15th International Society for Music Information Retrieval Conference (ISMIR 2014), October 2014\. 
+<span id="ref1">[1]</span> [Brecht De Man](/), [Brett Leonard](http://www.blpaudio.com), [Richard King](http://www.rkrecording.com) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[An analysis and evaluation of audio features for multitrack music mixtures](https://archives.ismir.net/ismir2014/paper/000293.pdf),” 15th International Society for Music Information Retrieval Conference (ISMIR 2014), October 2014\. 
 
 [2] [Brecht De Man](/), [Matthew Boerum](http://www.mattboerum.com/), [Brett Leonard](http://www.blpaudio.com/), [Richard King](http://www.rkrecording.com/), [George Massenburg](http://www.massenburg.com/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Perceptual evaluation of music mixing practices](http://www.aes.org/e-lib/browse.cfm?elib=17659),” 138th Convention of the Audio Engineering Society, May 2015\. 
 

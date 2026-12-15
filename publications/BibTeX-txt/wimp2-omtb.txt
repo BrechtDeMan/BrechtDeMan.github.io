@@ -1,0 +1,8 @@
+@inproceedings{deman2016omtb,
+  author    = {De Man, Brecht and Reiss, Joshua D.},
+  title     = {The {O}pen {M}ultitrack {T}estbed: Features, content and use cases},
+  booktitle = {2nd AES Workshop on Intelligent Music Production},
+  address   = {London, UK},
+  month     = {September},
+  year      = {2016}
+}

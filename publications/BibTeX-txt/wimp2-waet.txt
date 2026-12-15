@@ -1,0 +1,8 @@
+@inproceedings{jillings2016subjective,
+  author    = {Jillings, Nicholas and De Man, Brecht and Moffat, David and Reiss, Joshua D. and Stables, Ryan},
+  title     = {Subjective comparison of music production practices using the {W}eb {A}udio {E}valuation {T}ool},
+  booktitle = {2nd AES Workshop on Intelligent Music Production},
+  address   = {London, UK},
+  month     = {September},
+  year      = {2016}
+}
