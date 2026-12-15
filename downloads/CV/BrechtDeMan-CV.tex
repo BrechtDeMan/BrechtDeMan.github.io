@@ -19,9 +19,10 @@
 %
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\documentclass[letterpaper]{deedy-resume} % Use US Letter paper, change to a4paper for A4 
+\documentclass[a4paper]{deedy-resume} % Use A4 paper, change to letterpaper for US Letter 
 
 \usepackage{enumitem} 			% remove whitespace between items
+\geometry{hmargin=0.95cm} % A4 is 5.9 mm narrower than US Letter: keeps the same text width as Letter with 1.25 cm margins
 
 %\hyphenation{London}
 \begin{document}
@@ -33,15 +34,18 @@
 \lastupdated % Print the Last Updated text at the top right
 
 {\namesection{\href{https://www.google.com/search?q=Brecht+De+Man}{Brecht}}{\href{https://www.google.com/search?q=Brecht+De+Man}{De Man}}{ % Your name
-\urlstyle{same}\href{http://www.brechtdeman.com}{www.brechtdeman.com} \  | \  \href{https://uk.linkedin.com/in/brechtdeman}{linkedin.com/in/brechtdeman} \ | \ \href{https://twitter.com/brechtdeman}{@BrechtDeMan} \  | \ % Your website, LinkedIn profile or other web address
-\href{mailto:mail@brechtdeman.com}{mail@brechtdeman.com}  %\ | \  +44 0000 000000 % Your contact information
+\urlstyle{same}
+\href{http://www.brechtdeman.com}{www.brechtdeman.com} \  | \  
+\href{https://www.linkedin.com/in/BrechtDeMan/}{linkedin.com/in/brechtdeman} \ | \ \href{https://www.instagram.com/brechtdeman/}{@brechtdeman} \ % | \ % Your website, LinkedIn profile or other web address
+% \href{mailto:mail@brechtdeman.com}{mail@brechtdeman.com}  %\ | \  +44 0000 000000 % Your contact information
 }
 
 \flushright
-\scriptsize
 \vspace{-.4cm}
-Click the different items for more info\\
+\scriptsize{Click the different items for more info}\\
 \vspace{-.2cm}
+
+\normalsize
 
 %----------------------------------------------------------------------------------------
 %	LEFT COLUMN
@@ -57,126 +61,84 @@ Click the different items for more info\\
 
 \subsection{\href{http://www.qmul.ac.uk}{Queen Mary}}
 \subsection{\href{http://www.qmul.ac.uk}{University of London}}
-\descript{PhD in Computer Science}
-\location{\emph{Towards a Better Understanding of Mix Engineering}\\ 
-		Sep 2012 – Jan 2017}
+\location{Sep 2012 – Jan 2017 | London, UK}
+\descript{PhD in Electronic Engineering}
+%\small{PhD thesis: \emph{Towards a Better Understanding of Mix Engineering}} \\
+\small{Centre for Digital Music} \\
 \sectionspace % Some whitespace after the section
 
 
 \subsection{\href{http://www.mcgill.ca}{McGill University}}
+\location{Jul – Oct 2013 | Montr\'{e}al, Canada}
 \descript{Research internship}
-\location{Jul - Oct 2013 | Montr\'{e}al, Canada}
 \sectionspace % Some whitespace after the section
 
-\subsection{\href{https://www.ugent.be}{University of Ghent}}
+\subsection{\href{https://www.ugent.be}{Ghent University}}
 \location{Sep 2007 – Jun 2012 | Ghent, Belgium}
 \descript{MSc in Electronic Engineering}
 \location{Electronic Circuits and Systems}
-Magna cum laude\\
-MSc thesis: \textit{Active Compensation of Room-Independent Sound Reproduction} \\
+\small{Magna cum laude\\
+MSc thesis: \textit{Active Compensation of Room-Independent Sound Reproduction}} \\
 
 %\sectionspace % Some whitespace after the section
 \descript{BSc in Electronic Engineering}
-Cum laude\\
+\small{Cum laude}\\
 \sectionspace % Some whitespace after the section
 
 \subsection{\href{http://www.ethz.ch/}{Swiss Federal Institute}}
 \subsection{\href{http://www.ethz.ch/}{of Technology}}
-\descript{Erasmus Exchange, MSc level}
 \location{Sep 2010 – Aug 2011 | Z\"{u}rich, Switzerland}
-\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Links
-%------------------------------------------------
-
-%\section{Links} 
-%
-%\begin{tabular}{@{}ll}
-%LinkedIn:// &\href{http://www.linkedin.com/in/BrechtDeMan}{\bf BrechtDeMan} \\
-%Twitter:// &\href{https://twitter.com/BrechtDeMan}{\bf BrechtDeMan} \\
-%Github:// &\href{https://github.com/BrechtDeMan}{\bf BrechtDeMan} \\
-%Academia:// &\href{http://qmul.academia.edu/BrechtDeMan}{\bf BrechtDeMan} \\
-%\end{tabular}
-
-
-%Google+:// \href{https://www.google.com/+BrechtDeMan}{\bf +BrechtDeMan}
-
-
-%------------------------------------------------
-% Coursework
-%------------------------------------------------
-
-%\section{Coursework}
-%
-%\subsection{Graduate}
-%
-%Advanced Machine Learning \\
-%Open Source Software Engineering \\
-%Advanced Interactive Graphics \\
-%Compilers + Practicum \\
-%Cloud Computing
-%
-%\sectionspace % Some whitespace after the section
-%
-%%------------------------------------------------
-%
-%\subsection{Undergraduate}
-%
-%Information Retrieval \\
-%Operating Systems \\
-%Artificial Intelligence + Practicum \\
-%Functional Programming \\
-%Computer Graphics + Practicum \\
-%{\footnotesize \textit{\textbf{(Research Asst. \& Teaching Asst) }}} \\
-%Unix Tools and Scripting
-%
+\descript{Erasmus Exchange, master level}
 %\sectionspace % Some whitespace after the section
 
 %------------------------------------------------
 % Skills
 %------------------------------------------------
 
-\sectionspace % Some whitespace after the section
-\section{Skills}
-
-\subsection{Programming}
-
-Python \textbullet{} MATLAB \textbullet{} C++ \textbullet{} C \textbullet{} 
- HTML \textbullet{} JavaScript \textbullet{} Shell \textbullet{} LaTeX \\
-
-\sectionspace % Some whitespace after the section
-\subsection{Languages}
-
-\begin{tabular}{@{}ll}
-English & proficiency\\
-Dutch & native\\
-French & advanced\\
-German & intermediate (UZ\"{u}rich: C1)\\
-%German & C1 certificate University of Z\"{u}rich\\
-\end{tabular}
+%\sectionspace % Some whitespace after the section
+%\section{Languages}
+%
+%\begin{tabular}{@{}ll}
+%English & proficiency\\
+%Dutch & native\\
+%French & advanced\\
+%German & intermediate (UZ\"{u}rich: C1)\\
+%%German & C1 certificate University of Z\"{u}rich\\
+%\end{tabular}
 
 
-\sectionspace % Some whitespace after the section
-\sectionspace % Some whitespace after the section
+%\sectionspace % Some whitespace after the section
 
 
 %------------------------------------------------
 % Societies
 %------------------------------------------------
-
+\sectionspace % Some whitespace after the section
 \section{Other activities} 
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+
 \subsection{\href{http://www.aes.org}{Audio Engineering Society}}
-%\vspace{\topsep} % Hacky fix for awkward extra vertical space
+The only professional society devoted exclusively to audio technology. I have served its 10,000+ members in leadership roles at regional and global levels, most recently as:
 \begin{itemize}[noitemsep,nolistsep,leftmargin=*]
-\item Director (2021--2022)
+\item President (2026)
+\item Director (2021--2022, 2025--2027)
 \item Governor (2020--2021)
+\item Chair of the 2023 International Conference on Audio Education
 \item Chair of the Belgian Section
-\item Vice Chair of the Education Committee
-\item Former Chair of the Student Delegate Assembly, Chair of the London Student Section, and Committee Member of the British Section
-\item Reviewer of the Journal of the AES
+\item Vice Chair and founding member of Technical Committee on Machine Learning and Artificial Intelligence
+%\item Formerly Chair of the Student Delegate Assembly and London Student Section, and Committee Member of the British Section
+%\item Reviewer of the Journal of the AES
 %\item Chair of \textit{Up Your Output! 2015}, an international London based \\student event
-\item Helped organise several global conventions, conferences, and\\ student events
+%\item Helped organise several global conventions, conferences, and\\ student events
+\end{itemize}
+\sectionspace % Some whitespace after the section
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+
+\subsection{\href{https://www.routledge.com/Intelligent-Music-Production/Man-Stables-Reiss/p/book/9781138055193}{Author}}
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{itemize}[noitemsep,nolistsep,leftmargin=*]
+\item Book ``Intelligent Music Production'' published by Routledge in 2019: a reference work on a decade of research on smart audio engineering systems
+\item 30+ book chapters, articles, patents
 \end{itemize}
 
 %----------------------------------------------------------------------------------------
@@ -188,7 +150,7 @@ German & intermediate (UZ\"{u}rich: C1)\\
 %	RIGHT COLUMN
 %----------------------------------------------------------------------------------------
 %
-\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
+\begin{minipage}[t]{0.62\textwidth} % The right column takes up 66% of the text width of the page
 
 %------------------------------------------------
 % Experience
@@ -196,31 +158,63 @@ German & intermediate (UZ\"{u}rich: C1)\\
 
 \section{Experience}
 
-\runsubsection{\href{https://www.koncon.nl/en/}{Royal Conservatory of The Hague}}
+\runsubsection{\href{https://www.pxl.be/}{PXL University College}}
+\hspace{-0.1cm}\descript{| Head of Research}
+\location{Jan 2022 – present | Hasselt, Belgium}
+\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightitemize}
+\item Leading the centre of expertise at PXL-Music %, PXL University of Applied Sciences and Arts
+\item Managing research teams in areas of Immersive Music, STEM Education, Data Science and Artificial Intelligence
+\end{tightitemize}
+\sectionspace % Some whitespace after the section
+
+\runsubsection{\href{https://www.ie-net.be/event/53ste-hogere-cursus-akoestiek-audio-engineering-61/register}{Higher Acoustics Course}}
+\hspace{-0.1cm}\descript{| Lecturer}
+\location{Sep 2021 – present | Antwerp, Belgium}
+%\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightitemize}
+\item Loudspeaker Design and Placement at ``Hogere Cursus Akoestiek''
+\item Targeted at engineers, academics and professionals with technical degrees %who wish to specialise in acoustics
+\end{tightitemize}
+\sectionspace % Some whitespace after the section
+
+\runsubsection{\href{https://www.koncon.nl/}{Royal Conservatoire of The Hague}}
 \hspace{-0.1cm}\descript{| Guest Lecturer}
 \location{Sep 2019 – present | The Hague, Netherlands}
-\vspace{\topsep} % Hacky fix for awkward extra vertical space
+\begin{tightitemize}
+\item Research Coaching and Research Methodology at ``Art of Sound''
+\item Master student research supervision
+\end{tightitemize}
+\sectionspace % Some whitespace after the section
+
+\runsubsection{\href{https://www.brechtdeman.com}{Semantic Audio Labs}}
+\hspace{-0.1cm}\descript{| Founder \& Executive Director}
+\location{Dec 2018 – Nov 2021 | Birmingham, UK}
+\begin{tightitemize}
+\item Raised capital for music tech startup with up to 10 people
+\item Co-created the online collaborative Digital Audio Workstation ``Faders''
+% \item Currently board member %???
+\end{tightitemize}
+\sectionspace % Some whitespace after the section
 
 \runsubsection{\href{http://www.bcu.ac.uk}{Birmingham City University}}
 \hspace{-0.1cm}\descript{| Research Fellow}
 \location{Mar 2018 – Nov 2018 | Birmingham, UK}
-\vspace{\topsep} % Hacky fix for awkward extra vertical space
-%\begin{tightitemize}
-%%\item Queen Mary University of London teaching skills certificate
-%\item 
-%\end{tightitemize}
-%\sectionspace % Some whitespace after the section
-
-\runsubsection{\href{http://www.qmul.ac.uk}{Queen Mary}}
-\hspace{-0.1cm}\descript{| Postdoctoral Research Assistant}
-\location{Jan 2017 – Feb 2018 | London, UK}
-\vspace{\topsep} % Hacky fix for awkward extra vertical space
 \begin{tightitemize}
-%\item Queen Mary University of London teaching skills certificate
-\item Revealing the relationship between audio processing parameters/signal features and psychoacoustic assessment, funded by Yamaha Corporation. 
-\item Teaching Assistant for Digital Audio Effects, Procedural Programming, Digital Signal Processing, Real-Time Digital Signal Processing, Software Tools for Engineers, and Sound Recording and Production Techniques
+\item Commercialization of academic research
+\item Teaching: Signal Coding and Compression %(JPEG, MPEG)
 \end{tightitemize}
-%\sectionspace % Some whitespace after the section
+\sectionspace % Some whitespace after the section
+
+\runsubsection{\href{https://www.yamaha.com}{Yamaha Corporation}}
+\hspace{-0.1cm}\descript{| Postdoctoral Researcher} %Postdoctoral Research Assistant
+\location{Jan 2017 – Feb 2018 | London, UK}
+\begin{tightitemize}
+\item Revealing the relationship between audio processing parameters/signal features and psychoacoustic assessment%, funded by Yamaha Corporation
+%\item Teaching Assistant for Digital Audio Effects, Procedural Programming, Digital Signal Processing, Real-Time Digital Signal Processing, Software Tools for Engineers, and Sound Recording and Production Techniques (2012 – 2017)
+%\item Queen Mary University of London teaching skills certificate
+\end{tightitemize}
+\sectionspace % Some whitespace after the section
 
 %\runsubsection{\href{https://www.yamaha.com/}{Yamaha Corporation}}
 %\hspace{-0.1cm}\descript{| Associate Researcher}
@@ -234,38 +228,48 @@ German & intermediate (UZ\"{u}rich: C1)\\
 
 %------------------------------------------------
 
-%\runsubsection{\href{http://www.qmul.ac.uk}{Queen Mary}}
-%\hspace{-0.1cm}\descript{| Postgraduate Teaching Assistant}
-%\location{Sep 2012 – Jun 2015 | London, UK}
-%%\vspace{\topsep} % Hacky fix for awkward extra vertical space
-%\begin{tightitemize}
-%%\item Queen Mary University of London teaching skills certificate
-%\item Teaching assistant for Digital Audio Effects (C++), Procedural Programming (Java), Digital Signal Processing (MATLAB), Real-Time DSP, Software Tools for Engineers (Shell, MATLAB), and Sound Recording and Production Techniques
-%\end{tightitemize}
-%%\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-
-\runsubsection{\href{https://www.landr.com/en}{MixGenius}}
+\runsubsection{\href{https://www.landr.com}{MixGenius}}
 \hspace{-0.1cm}\descript{(now LANDR) | Associate Researcher}
 \location{Jul 2013 – Oct 2013 | Montr\'{e}al, Canada}
 %\vspace{\topsep} % Hacky fix for awkward extra vertical space
 \begin{tightitemize}
-\item Investigated perception of music production practices
+\item Investigated perception of music production practices in startup stage
 \item Developed and refactored intelligent audio production tools in C++
 \end{tightitemize}
-%\sectionspace % Some whitespace after the section
+\sectionspace % Some whitespace after the section
 
 %------------------------------------------------
 
-\runsubsection{\href{http://ugent.be}{University of Ghent}}
-\hspace{-0.1cm}\descript{| Software Developer} 
-\location{Jul 2010 – Aug 2010 | Ghent, Belgium}
+\runsubsection{\href{http://www.qmul.ac.uk}{Queen Mary}}
+\hspace{-0.1cm}\descript{| Postgraduate Teaching Assistant}
+\location{Sep 2012 – Jan 2017 | London, UK}
+%\vspace{\topsep} % Hacky fix for awkward extra vertical space
 \begin{tightitemize}
-\item Implemented indoor localisation system for mobile robots using IR and dead reckoning (modelling in Python, microprocessor programming in C)
+%\item Queen Mary University of London teaching skills certificate
+\item %Teaching assistant for 
+Digital Audio Effects (C++), Procedural Programming (Java), Digital Signal Processing (MATLAB), Software Tools for Engineers (Shell, MATLAB), Real-Time DSP, and Sound Recording and Production Techniques
 \end{tightitemize}
+\sectionspace % Some whitespace after the section
 
+%%------------------------------------------------
+
+%\runsubsection{\href{http://ugent.be}{University of Ghent}}
+%\hspace{-0.1cm}\descript{| Software Developer} 
+%\location{Jul 2010 – Aug 2010 | Ghent, Belgium}
+%\begin{tightitemize}
+%\item Implemented indoor localisation system for mobile robots using IR and dead reckoning (modelling in Python, microprocessor programming in C)
+%\end{tightitemize}
 %\sectionspace % Some whitespace after the section
+
+
+%\runsubsection{Author}
+%\hspace{-0.1cm}\descript{}
+%\location{2012 – present}
+%\begin{tightitemize}
+%\item \href{https://www.routledge.com/Intelligent-Music-Production/Man-Stables-Reiss/p/book/9781138055193}{Book ``Intelligent Music Production''} published by Routledge in 2019: The reference to a decade of research on smart audio engineering systems
+%\item 30+ book chapters, articles, patents
+%\end{tightitemize}
+
 
 %------------------------------------------------
 
@@ -273,80 +277,156 @@ German & intermediate (UZ\"{u}rich: C1)\\
 \hspace{-0.1cm}\descript{| Music Teacher and Sound Engineer}
 \location{2005 – present}
 \begin{tightitemize}
-\item Taught piano, drums, music theory, history of jazz/pop, electronic music, and gave rhythm, improvisation, styles and band coaching workshops, on a weekly basis and at 6 summer camps, with \href{http://www.jeugdenmuziekbrussel.be}{\textbf{Jeugd en Muziek Brussel}} and privately
+\item Piano, drums, music theory, history of jazz/pop, electronic music, %and gave 
+rhythm, improvisation, styles and band coaching; %classes and workshops
+on a weekly basis and at 6 summer camps; with \href{https://jeugdenmuziek.be/}{\textbf{Jeugd en Muziek Brussel}} and privately
+\item Tutoring high school and university students in maths and physics
 \item Live sound engineer for various festivals in Belgium, government-certified
-\item Recording engineer for various solo artists, ensembles and bands in London
+\item Recording engineer for various solo artists and ensembles in London, UK
+\item Construction and operation of recording studio in Londerzeel, Belgium
 \end{tightitemize}
-
-%\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Projects
-%------------------------------------------------
-
-\section{Projects}
-
-\runsubsection{\href{http://multitrack.eecs.qmul.ac.uk}{The Open Multitrack Testbed}}
-\hspace{-0.1cm}\descript{| project lead}
-
-\location{Sep 2013 – present | JavaScript, Python, HTML/CSS}
-Led the development of this online repository for multitrack audio and mixes thereof, including a semantic database of metadata to allow searching and filtering. \\
-%Currently curating content, testing and maintenance. \\%(JavaScript, Python, SPARQL, HTML/CSS).\\
-\href{http://www.brechtdeman.com/downloads/aes137.pdf}{Publication at the 137\textsuperscript{th} Convention of the Audio Engineering Society}. 
-
-\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-
-\runsubsection{\href{http://www.semanticaudio.co.uk}{SAFE audio plugins}}
-\hspace{-0.1cm}\descript{| developer and researcher}
-\location{Dec 2013 – May 2014 | C++, Python}
-Research project in collaboration with \href{http://www.bcu.ac.uk}{BCU} on capture of musical semantics data from the producer's DAW. 
-Developed a suite of semantic audio effects in C++ for retrieval and storage of settings based on descriptive terms and audio features. \\
-\href{http://www.terasoft.com.tw/conf/ismir2014/LBD/LBD15.pdf}{Publication at the 15\textsuperscript{th} International Society for Music Information Retrieval conference.}
-
-%\sectionspace % Some whitespace after the section
-
-%------------------------------------------------
-% Awards
-%------------------------------------------------
-
-\section{Honours and Awards} 
-
-\begin{tabular}{@{}rll}
-2016 & Best Poster Presentation & Audio Developer Conference\\
-2014 & \href{http://labrosa.ee.columbia.edu/hamr_ismir2014/proceedings/doku.php?id=intelligent_audio_switch_box}{Best Code} & \href{http://labrosa.ee.columbia.edu/hamr_ismir2014/proceedings/doku.php?id=intelligent_audio_switch_box}{Hacking Audio and Music Research in Taiwan}\\
-2014 & \href{http://www.aes.org/education/foundation/awards.cfm}{HARMAN Scholar} & \href{http://www.aes.org/education/foundation/awards.cfm}{AES Educational Foundation scholarship}\\
-2014 & \href{http://www.abtanet.org.uk/Awards/Detail/6/2014-ABTA-Doctoral-Researcher-Awards/}{Honourable Mention} & \href{http://www.abtanet.org.uk/Awards/Detail/6/2014-ABTA-Doctoral-Researcher-Awards/}{ABTA Doctoral Researcher Awards} \\
-2013 & \href{http://www.aes.org/press/?ID=215}{HARMAN Scholar} & \href{http://www.aes.org/press/?ID=215}{AES Educational Foundation scholarship}\\
-2010 & 1st prize & ETH/Hilti business simulation game\\
-2010 & 2nd prize & ETH Digital Business Model competition
-\end{tabular}
-
-\sectionspace % Some whitespace after the section
 
 %----------------------------------------------------------------------------------------
 
 \end{minipage} % The end of the right column
 
-%----------------------------------------------------------------------------------------
-%	SECOND PAGE (EXAMPLE)
-%----------------------------------------------------------------------------------------
-
+%
+%%----------------------------------------------------------------------------------------
+%%	SECOND PAGE
+%%----------------------------------------------------------------------------------------
+%
 %\newpage % Start a new page
-
-%\begin{minipage}[t]{0.33\textwidth} % The left column takes up 33% of the text width of the page
-
-%\section{Example Section}
-
+%
+%\begin{minipage}[t]{0.28\textwidth} % The left column takes up 33% of the text width of the page
+%
+%\section{Certifications}
+%\sectionspace % Some whitespace after the section
+%
+%\begin{itemize}[noitemsep,nolistsep,leftmargin=*]
+%\item \textbf{Innovation Training} \\ TomorrowLab
+%\item \textbf{RedNet Certification} \emph{(Advanced)} \\ Focusrite Pro
+%\item \textbf{Dante Certification} \\ Audinate
+%\item \textbf{Machine Learning} \\ Stanford University, Coursera
+%\item \textbf{TOEFL} \emph{(115/120)} \\ Educational Testing Service
+%\item \textbf{Sound Engineering} \\ Rockfabriek Brussels
+%\end{itemize}
+%
+%\sectionspace % Some whitespace after the section
+%
+%\section{Skills}
+%
+%\subsection{Programming}
+%
+%Python \textbullet{} MATLAB \textbullet{} C++ \textbullet{} C \textbullet{} 
+%JavaScript \textbullet{} Web Audio API \textbullet{} LaTeX
+%%\textbullet{} Shell   HTML \textbullet{} 
+%
+%\sectionspace % Some whitespace after the section
+%
+%%\subsection{Project Management}
+%%
+%%Scrum \textbullet{} Agile \textbullet{} Waterfall
+%
+%\sectionspace % Some whitespace after the section
+%
+%\subsection{Languages}
+%
+%\begin{tabular}{@{}ll}
+%English & fluent\\
+%Dutch & native\\
+%French & advanced\\
+%German & intermediate (UZ\"{u}rich: C1)\\
+%%German & C1 certificate University of Z\"{u}rich\\
+%\end{tabular}
+%
+%\sectionspace % Some whitespace after the section
+%
+%%\subsection{Key Qualities}
+%%
+%%Highly structured and organised \textbullet{} Focussed and goal-oriented \textbullet{} Clear communicator \textbullet{} Attention to detail \textbullet{} Natural leader in academic, commercial, nonprofit and artistic environments
+%
+%\sectionspace % Some whitespace after the section
+%
+%%\subsection{Research}
+%%
+%%Data Science \textbullet{} Web Analytics \textbullet{} 
+%
+%
 %\end{minipage} % The end of the left column
 %\hfill
-%\begin{minipage}[t]{0.66\textwidth} % The right column takes up 66% of the text width of the page
-
-%\section{Example Section 2}
-
+%\begin{minipage}[t]{0.67\textwidth} % The right column takes up 62% of the text width of the page
+%
+%\section{Projects}
+%
+%\runsubsection{\href{https://en.antelopeaudio.com/}{Antelope Audio}}
+%\hspace{-0.1cm}\descript{| Copywriter}
+%\location{Nov 2021 – Apr 2022 | English}
+%Wrote taglines, marketing materials, product pages and blog posts for Antelope Audio, high end audio equipment manufacturer. 
+%
+%\sectionspace % Some whitespace after the section
+%
+%%------------------------------------------------
+%
+%\runsubsection{Faders}
+%\hspace{-0.1cm}\descript{| Startup founder}
+%\location{Feb 2017 – Nov 2021 | JavaScript, Python, HTML/CSS}
+%Spinout company from Birmingham City University with founder-led angel investment round. Managed a team of up to 10 people. 
+%
+%\sectionspace % Some whitespace after the section
+%
+%%------------------------------------------------
+%
+%\runsubsection{\href{https://github.com/BrechtDeMan/WebAudioEvaluationTool/}{Web Audio Evaluation Tool}}
+%\hspace{-0.1cm}\descript{| developer and researcher}
+%
+%\location{Mar 2015 – ... | JavaScript, Python, HTML/CSS}
+%Free Open Source Software (FOSS) for online listening tests for research purposes. \\ %Most used and cited resource of my career!
+%Volunteer sustainable research software project used in countless peer-reviewed studies and as part of a natural history museum installation.\\
+%\small{\emph{Publications at the \href{https://zenodo.org/record/851157}{12\textsuperscript{th} Sound and Music Computing Conference}, \href{https://smartech.gatech.edu/bitstream/handle/1853/54595/WAC2016-67.pdf}{2\textsuperscript{nd} Web Audio Conference}, the \href{http://c4dm.eecs.qmul.ac.uk/events/wimp2/DeMan-WAET.pdf}{2\textsuperscript{nd} Workshop on Intelligent Music Production}, ...}}
+%
+%\sectionspace % Some whitespace after the section
+%
+%%------------------------------------------------
+%
+%\runsubsection{\href{https://somagroup.co.uk/applications/safe-plugins}{SAFE audio plugins}}
+%\hspace{-0.1cm}\descript{| developer and researcher}
+%\location{Dec 2013 – May 2014 | C++, Python}
+%Research project in collaboration with \href{http://www.bcu.ac.uk}{Birmingham City University's} \href{https://www.bcu.ac.uk/computing/research/digital-media-technology}{Digital Media Technology Lab} on capture of musical semantics data from the producer's workstation. 
+%Developed a suite of semantic audio effects in C++ for retrieval and storage of settings based on descriptive terms and audio features. \\
+%\small{\emph{Publications at the \href{http://www.terasoft.com.tw/conf/ismir2014/LBD/LBD15.pdf}{15\textsuperscript{th} International Society for Music Information Retrieval conference} and at the \href{https://dl.acm.org/doi/10.1145/2964284.2967238}{24\textsuperscript{th} ACM International Conference on Multimedia}}}
+%
+%\sectionspace % Some whitespace after the section
+%
+%%------------------------------------------------
+%
+%\runsubsection{\href{http://multitrack.eecs.qmul.ac.uk}{The Open Multitrack Testbed}}
+%\hspace{-0.1cm}\descript{| project lead}
+%
+%\location{Sep 2013 – Jan 2017 | JavaScript, Python, HTML/CSS}
+%An online repository for multitrack audio and mixes, including a semantic database of metadata to allow for searching and filtering. \\
+%I conceived the project, sourced funding, supervised a software developer and a content curator, and presented the resource at international conferences. \\
+%%Currently curating content, testing and maintenance. \\%(JavaScript, Python, SPARQL, HTML/CSS).\\
+%\small{\emph{\href{http://www.brechtdeman.com/downloads/aes137.pdf}{Publication at the 137\textsuperscript{th} Convention of the Audio Engineering Society}}}
+%
+%%\sectionspace % Some whitespace after the section
+%
+%
+%
+%\section{Honours and Awards}
+%\begin{tabular}{@{}rll}
+%2016 & Best Poster Presentation & \href{https://audio.dev/}{Audio Developer Conference}\\
+%2014 & \href{http://labrosa.ee.columbia.edu/hamr_ismir2014/proceedings/doku.php?id=intelligent_audio_switch_box}{Best Code} & \href{http://labrosa.ee.columbia.edu/hamr_ismir2014/proceedings/doku.php?id=intelligent_audio_switch_box}{Hacking Audio and Music Research in Taipei, Taiwan}\\
+%2014 & \href{https://www.aes.org/press/?ID=273}{HARMAN Scholar} & \href{https://www.aes.org/press/?ID=273}{AES Educational Foundation scholarship}\\
+%2014 & \href{https://www.abtanet.org.uk/events/16}{Honourable Mention} & \href{https://www.abtanet.org.uk/events/16}{ABTA Doctoral Researcher Awards} \\
+%2013 & \href{http://www.aes.org/press/?ID=215}{HARMAN Scholar} & \href{http://www.aes.org/press/?ID=215}{AES Educational Foundation scholarship}\\
+%2010 & 1\textsuperscript{st} prize & ETH/Hilti business simulation game\\
+%2010 & 2\textsuperscript{nd} prize & ETH Digital Business Model competition
+%\end{tabular}
+%
+%
+%
 %\end{minipage} % The end of the right column
-
+%
 %----------------------------------------------------------------------------------------
 
 \end{document}

@@ -8,8 +8,10 @@
 \ProcessOptions\relax
 \LoadClass{article}
 
+%\usepackage[hmargin=1.25cm, vmargin=0.75cm]{geometry} % Specifies horizontal and vertical page margins
 \usepackage[hmargin=1.25cm, vmargin=0.75cm]{geometry} % Specifies horizontal and vertical page margins
 \usepackage{hyperref} % Required for links
+\ExplSyntaxOn\tl_put_right:Nn \l_text_case_exclude_arg_tl { \href }\ExplSyntaxOff % Keep the URL of \href as is when headings are uppercased with \MakeUppercase
 
 %----------------------------------------------------------------------------------------
 %	COLORS
@@ -37,14 +39,23 @@
 %----------------------------------------------------------------------------------------
 
 \usepackage[absolute]{textpos} % Required for positioning the Last Updated text at the top right of the page
-\usepackage[UKenglish]{isodate} % Prints the Last Updated date in UK English format
+%\usepackage[UKenglish]{isodate} % Prints the Last Updated date in UK English format
+\usepackage[iso,UKenglish]{isodate} % Prints the Last Updated date in UK English format
 
 \setlength{\TPHorizModule}{0.01\paperwidth} % Sets the units for the horizontal position used in the \begin{textblock} argument
 \setlength{\TPVertModule}{0.01\paperwidth} % Sets the units for the vertical position used in the \begin{textblock} argument
 \newcommand{\lastupdated}{ % Create a new command for printing the Last Updated text
-\begin{textblock}{25}(75,2) % The position of the Last Updated text on the page (75% of the page across, 2% down)
+\begin{textblock}{25}(72,2) % The position of the Last Updated text on the page (75% of the page across, 2% down)
 \color{date}\fontspec[Path = fonts/raleway/]{Raleway-ExtraLight}\fontsize{8pt}{10pt}\selectfont % Text styling of the text
 Last Updated on \today % Last Updated text
+\end{textblock}}
+
+
+
+\newcommand{\laatstgeupdatet}{ % Create a new command for printing the Last Updated text
+\begin{textblock}{25}(72,2) % The position of the Last Updated text on the page (75% of the page across, 2% down)
+\color{date}\fontspec[Path = fonts/raleway/]{Raleway-ExtraLight}\fontsize{8pt}{10pt}\selectfont % Text styling of the text
+Laatst ge\"{u}pdatet op \today % Last Updated text
 \end{textblock}}
 
 %----------------------------------------------------------------------------------------
@@ -78,10 +89,10 @@ Last Updated on \today % Last Updated text
 \color{headings}\scshape\fontspec[Path = fonts/lato/]{Lato-Lig}\fontsize{16pt}{24pt}\selectfont \raggedright\uppercase}{}{0em}{}
 
 \titleformat{\subsection}{ % Customize the subsections and places worked/studied titles
-\color{subheadings}\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{12pt}{12pt}\selectfont\bfseries\uppercase}{}{0em}{}
+\color{subheadings}\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{12pt}{12pt}\selectfont\bfseries}{}{0em}{\MakeUppercase} % \MakeUppercase as the last before-code command takes the title as its argument and leaves \href URLs intact
 
 \newcommand{\runsubsection}[1]{ % Used for creating subsections where a description is required on the same line
-\color{subheadings}\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{12pt}{12pt}\selectfont\bfseries\uppercase {#1} \normalfont}
+\color{subheadings}\fontspec[Path = fonts/lato/]{Lato-Bol}\fontsize{12pt}{12pt}\selectfont\bfseries\MakeUppercase{#1} \normalfont} % \MakeUppercase leaves \href URLs intact (unlike \uppercase)
 
 \newcommand{\descript}[1]{ % Used for describing the subsection either on the same line or underneath
 \color{subheadings}\raggedright\scshape\fontspec[Path = fonts/raleway/]{Raleway-Medium}\fontsize{11pt}{13pt}\selectfont {#1 \\} \normalfont}
