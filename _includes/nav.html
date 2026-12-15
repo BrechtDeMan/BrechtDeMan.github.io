@@ -6,6 +6,10 @@
         <div class="trigger">
             <!-- http://www.w3schools.com/howto/howto_js_topnav.asp -->
             <ul class="topnav" id="myTopnav">
+                <li {% if page.url contains "/bio/" %}class="active"{% endif %}>
+                  <a href="/bio/" target="_self">Bio</a>
+                </li>
+
                 <li {% if page.url contains "/blog/" %}class="active"{% endif %}>
                   <a href="/blog/" target="_self">Blog</a>
                 </li>
@@ -19,7 +23,7 @@
                 </li>
 
                 <li class="icon" onclick="hamburgerClicked()">
-                  <a href="javascript:void(0);" onclick="toggleResponsive()">
+                  <a href="#" role="button" aria-label="Menu" target="_self" onclick="toggleResponsive(); return false;">
                   <!-- &#9776; -->
                   <div id="nav-icon4">
                     <span></span>

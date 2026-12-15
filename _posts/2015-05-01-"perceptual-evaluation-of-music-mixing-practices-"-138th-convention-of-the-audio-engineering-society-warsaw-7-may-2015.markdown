@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /1/post/2015/05/perceptual-evaluation-of-music-mixing-practices-138th-convention-of-the-audio-engineering-society-warsaw-7-may-2015.html
 layout: post
 title: '"Perceptual evaluation of music mixing practices," 138th Convention of the
   Audio Engineering Society, Warsaw, 7 May 2015'
@@ -9,7 +11,7 @@ excerpt_separator: <!--more-->
 
 I will present the following paper
 
-> [Brecht De Man](http://brechtdeman.com/), [Matthew Boerum](http://www.mattboerum.com/), [Brett Leonard](http://www.blpaudio.com/), [Richard King](http://www.rkrecording.com/), [George Massenburg](http://www.massenburg.com/) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[Perceptual evaluation of music mixing practices](http://brechtdeman.com/publications.html),” 138th Convention of the Audio Engineering Society, May 2015. 
+> [Brecht De Man](http://brechtdeman.com/), [Matthew Boerum](http://www.mattboerum.com/), [Brett Leonard](http://www.blpaudio.com/), [Richard King](http://www.rkrecording.com/), [George Massenburg](http://www.massenburg.com/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Perceptual evaluation of music mixing practices](http://brechtdeman.com/publications.html),” 138th Convention of the Audio Engineering Society, May 2015. 
 
 on Thursday 7 May at 3pm CET in the session _"[P3 - (Lecture) Recording and Production](http://www.aes.org/events/138/papers/?ID=4358)"_ at the upcoming Convention of the Audio Engineering Society, in Warsaw, Poland.   
 

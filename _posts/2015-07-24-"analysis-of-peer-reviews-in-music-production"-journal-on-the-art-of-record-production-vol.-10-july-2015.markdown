@@ -9,7 +9,7 @@ excerpt_separator: <!--more-->
 
 **Read and cite: **
 
-> [Brecht De Man](http://www.brechtdeman.com/) and [Joshua D. Reiss,](http://www.eecs.qmul.ac.uk/~josh/index.htm) "[Analysis of Peer Reviews in Music Production](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/)," Journal on the Art of Record Production, Vol. 10, July 2015. [[html](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/) &#124; [pdf](http://brechtdeman.com/publications/jarp10.pdf) &#124; [BibTeX](http://brechtdeman.com/publications/jarp10.txt)]
+> [Brecht De Man](http://www.brechtdeman.com/) and [Joshua D. Reiss,](https://webspace.eecs.qmul.ac.uk/joshua.reiss/) "[Analysis of Peer Reviews in Music Production](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/)," Journal on the Art of Record Production, Vol. 10, July 2015. [[html](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/) &#124; [pdf](/publications/pdf/jarp10.pdf) &#124; [BibTeX](/publications/BibTeX-txt/jarp10.txt)]
 
 _[>> Go to Publications](/publications.html)_  
 
@@ -24,6 +24,6 @@ In December I already presented this work at the Art of Record Production (ARP) 
 <blockquote class="twitter-tweet" data-lang="en"><p lang="en" dir="ltr">My presentation&#39;s audience in the small but nice Mixing Suite <a href="https://twitter.com/UniOslo">@UniOslo</a> <a href="https://twitter.com/hashtag/ARPOslo2014?src=hash">#ARPOslo2014</a> Thanks! <a href="http://t.co/ZBojDu8XIw">pic.twitter.com/ZBojDu8XIw</a></p>&mdash; Brecht De Man (@BrechtDeMan) <a href="https://twitter.com/BrechtDeMan/status/540525574805258240">December 4, 2014</a></blockquote>
 <script async src="//platform.twitter.com/widgets.js" charset="utf-8"></script>
 
-Most relevant resources are referenced in the paper (the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk), the [Audio Perceptual Evaluation (APE) toolbox](https://code.soundsoftware.ac.uk/projects/ape) for MATLAB, and the more recent [Web Audio Evaluation Tool](https://code.soundsoftware.ac.uk/projects/webaudioevaluationtool) for browser-based listening tests) for sustainability and reproducibility of the research.   
+Most relevant resources are referenced in the paper (the [Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk), the Audio Perceptual Evaluation (APE) toolbox for MATLAB, and the more recent [Web Audio Evaluation Tool](https://github.com/BrechtDeMan/WebAudioEvaluationTool) for browser-based listening tests) for sustainability and reproducibility of the research.   
 The (anonymised) comments and other data resulting from the perceptual evaluation will be made available soon on this page, hopefully in interactive form.   
-Information on the listening test (such as impulse responses of the listening environment) are included in [this previous blog post.](http://www.brechtdeman.com/1/post/2015/05/perceptual-evaluation-of-music-mixing-practices-138th-convention-of-the-audio-engineering-society-warsaw-7-may-2015.html) 
+Information on the listening test (such as impulse responses of the listening environment) are included in [this previous blog post.](/blog/perceptual-evaluation-of-music-mixing-practices-138th-convention-of-the-audio-engineering-society-warsaw-7-may-2015.html) 

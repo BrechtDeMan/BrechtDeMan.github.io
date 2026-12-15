@@ -10,9 +10,10 @@ timezone: Europe/Brussels
 
 # Site settings
 title: Brecht De Man
-description: > # this means to ignore newlines until "baseurl:"
-  Welcome to the personal website of Brecht De Man, audio researcher, 
-  developer, recording engineer and musician. 
+tagline: Head of Research at PXL-Music
+description: >- # this means to ignore newlines until "baseurl:"
+  Brecht De Man is Head of Research at PXL-Music, 2026 President of the
+  Audio Engineering Society, and author of Intelligent Music Production.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.brechtdeman.com" # the base hostname & protocol for your site
 twitter_username: BrechtDeMan # X (formerly Twitter)
@@ -21,10 +22,43 @@ github_username:  BrechtDeMan
 stackoverflow_username: 3193542/brechtdeman
 linkedin_username: BrechtDeMan
 scholar_username: 3ndnho0AAAAJ
+orcid_id: 0000-0001-9587-3629
 paginate: 5
 plugins:
 - jekyll-paginate
 - jekyll-redirect-from
+- jekyll-seo-tag
+- jekyll-sitemap
+
+# SEO (jekyll-seo-tag): page titles, descriptions, social cards and structured data
+lang: en
+author: Brecht De Man
+logo: /favicon/android-chrome-192x192.png
+social:
+  name: Brecht De Man
+  links:
+    - https://www.linkedin.com/in/BrechtDeMan
+    - https://scholar.google.com/citations?user=3ndnho0AAAAJ
+    - https://orcid.org/0000-0001-9587-3629
+    - https://github.com/BrechtDeMan
+    - https://x.com/BrechtDeMan
+    - https://www.instagram.com/BrechtDeMan
+    - https://stackoverflow.com/users/3193542/brechtdeman
+
+# Keep redirect stubs, verification files and the viva presentation copy out of the sitemap
+defaults:
+- scope:
+    path: "downloads/viva"
+  values:
+    sitemap: false
+- scope:
+    path: "googlea99d8fdaf19dddc2.html"
+  values:
+    sitemap: false
+- scope:
+    path: "a30640146880.html"
+  values:
+    sitemap: false
 paginate_path: "/blog/page:num"
 redirects: yes
 permalink: /blog/:title.html # custom structure for blog (sans :categories/:year/:month/:day)

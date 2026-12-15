@@ -6,7 +6,7 @@ tags: [developer, Python]
 excerpt_separator: <!--more-->
 ---
 
-This is a sequel to my earlier blog post [Getting started with Python / The Secret Santa problem](http://brechtdeman.com/1/post/2015/02/getting-started-with-pythonthe-secret-santa-problem.html), which I wrote as a 'Valentine special' (it was written for a Secret Valentine event with upwards of 50 attendees).   
+This is a sequel to my earlier blog post [Getting started with Python / The Secret Santa problem](/blog/getting-started-with-python-the-secret-santa-problem.html), which I wrote as a 'Valentine special' (it was written for a Secret Valentine event with upwards of 50 attendees).   
 
 These two Python scripts take care of the sometimes tedious task of pairing up participants, and emailing each of them to tell them whom to buy/make a present, and sometimes further instructions. For smaller events, where the pairing isn't usually that tedious, there's still the additional advantage that it is purely objective (nobody is to blame when someone is annoyed with who they have to buy a present for or a receive a present from), and you can send out the emails without having a clue who gets whom, if you don't peek. 
 

@@ -365,7 +365,7 @@ ul.topnav li.icon {display: none;}
   ul.topnav.responsive li:not(:last-child) a {
     display: block;
     text-align: right;
-    padding-right: 50px;
+    padding-right: 64px; /* clear the menu icon */
   }
 }
 

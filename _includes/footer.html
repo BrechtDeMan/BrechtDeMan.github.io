@@ -101,6 +101,21 @@
                 </td>
               </tr>
           {% endif %}
+
+          {% if site.orcid_id %}
+              <tr>
+                <td>
+                  <a href="https://orcid.org/{{ site.orcid_id }}">
+                    <i class="fa-brands fa-orcid"></i> 
+                  </a>
+                </td>
+                <td>
+                  <a href="https://orcid.org/{{ site.orcid_id }}">
+                    ORCID
+                  </a>
+                </td>
+              </tr>
+          {% endif %}
         </table>
       </div>
 

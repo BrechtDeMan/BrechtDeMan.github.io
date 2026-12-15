@@ -8,7 +8,7 @@ excerpt_separator: <!--more-->
 
 Audio material for a paper to be presented at the 8th Art of Record Production Conference in Québec City, 12–14 July [<a href="#ref1" target="_self">1</a>], and the 135th Convention of the Audio Engineering Society in New York City, 17–20 October [<a href="#ref2" target="_self">2</a>]. 
 
-Raw multitracks from [Weathervane Music's Shaking Through](www.shakingthrough.com). Compared are a knowledge-engineered autonomous mixing system (_KEAMS_ - subject of the research), an autonomous mixing system solely based on extracted, low-level signal features (_VST_), two human mixing engineers (_amateur_ and _pro_) and a sum of the peak-normalised, raw audio (_sum_). 
+Raw multitracks from Weathervane Music's Shaking Through. Compared are a knowledge-engineered autonomous mixing system (_KEAMS_ - subject of the research), an autonomous mixing system solely based on extracted, low-level signal features (_VST_), two human mixing engineers (_amateur_ and _pro_) and a sum of the peak-normalised, raw audio (_sum_). 
 
 [soundcloud.com/brecht-de-man/sets/aes135-audio-material](https://soundcloud.com/brecht-de-man/sets/aes135-audio-material)
 
@@ -16,6 +16,6 @@ Raw multitracks from [Weathervane Music's Shaking Through](www.shakingthrough.co
 
 <br>
 
-<span id="ref1">[1]</span> [Brecht De Man](/) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[A semantic approach to autonomous mixing](http://arpjournal.com/2639/a-semantic-approach-to-autonomous-mixing/)”, Journal on the Art of Record Production, Vol. 8, December 2013\.
+<span id="ref1">[1]</span> [Brecht De Man](/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[A semantic approach to autonomous mixing](/publications/pdf/jarp8.pdf)”, Journal on the Art of Record Production, Vol. 8, December 2013\.
 
-<span id="ref2">[2]</span> [Brecht De Man](/) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[A knowledge-engineered autonomous mixing system](http://www.aes.org/e-lib/browse.cfm?elib=17011),” 135th Convention of the Audio Engineering Society, October 2013\.
+<span id="ref2">[2]</span> [Brecht De Man](/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[A knowledge-engineered autonomous mixing system](http://www.aes.org/e-lib/browse.cfm?elib=17011),” 135th Convention of the Audio Engineering Society, October 2013\.

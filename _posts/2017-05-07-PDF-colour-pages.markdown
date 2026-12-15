@@ -59,7 +59,7 @@ Make sure the input and output name aren't the same, or you get a blank document
 
 I have also tried to save a PDF in Mac OS X's preview, with a Black & White or Gray Tone Quartz Filter, but this didn't do the trick for me. The above works like a charm though. 
 
-Using [ImageMagick](http://imagemagick.org/script/index.php), the result gets rasterised and of very poor quality if you zoom in a bit. (Almost sent it off like this!) 
+Using [ImageMagick](https://imagemagick.org/), the result gets rasterised and of very poor quality if you zoom in a bit. (Almost sent it off like this!) 
 However, for changing the colour map of raster images the following works fine:
 
 {% highlight bash %}

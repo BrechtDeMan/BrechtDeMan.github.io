@@ -6,7 +6,7 @@ tags: [research, mix engineering]
 excerpt_separator: <!--more-->
 ---
 
-[Brecht De Man](/), [Kirk McNally](http://www.stereosonic.org/phd/cv.html) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production](http://www.aes.org/e-lib/browse.cfm?elib=18548),” Journal of the Audio Engineering Society, Vol. 65 (1/2), pp. 108-116, January/February 2017\. 
+[Brecht De Man](/), [Kirk McNally](http://www.stereosonic.org/phd/cv.html) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Perceptual Evaluation and Analysis of Reverberation in Multitrack Music Production](http://www.aes.org/e-lib/browse.cfm?elib=18548),” Journal of the Audio Engineering Society, Vol. 65 (1/2), pp. 108-116, January/February 2017\. 
 [[pdf](/publications/pdf/jaes-DREAMS-hires.pdf) &#124; [BibTeX](/publications/BibTeX-txt/jaes-dreams.txt)]
 
 * * * 
@@ -53,8 +53,8 @@ PS: Kudos to the [DREAMS project](http://www.dreams-itn.eu) for using the Oxford
 
 <br>
 
-<span id="ref1">[1]</span> [Brecht De Man](/), [Brett Leonard](http://www.blpaudio.com), [Richard King](http://www.rkrecording.com) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[An analysis and evaluation of audio features for multitrack music mixtures](http://www.terasoft.com.tw/conf/ismir2014/proceedings/T025_293_Paper.pdf),” 15th International Society for Music Information Retrieval Conference (ISMIR 2014), October 2014\. 
+<span id="ref1">[1]</span> [Brecht De Man](/), [Brett Leonard](http://www.blpaudio.com), [Richard King](http://www.rkrecording.com) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[An analysis and evaluation of audio features for multitrack music mixtures](http://www.terasoft.com.tw/conf/ismir2014/proceedings/T025_293_Paper.pdf),” 15th International Society for Music Information Retrieval Conference (ISMIR 2014), October 2014\. 
 
-[2] [Brecht De Man](/), [Matthew Boerum](http://www.mattboerum.com/), [Brett Leonard](http://www.blpaudio.com/), [Richard King](http://www.rkrecording.com/), [George Massenburg](http://www.massenburg.com/) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[Perceptual evaluation of music mixing practices](http://www.aes.org/e-lib/browse.cfm?elib=17659),” 138th Convention of the Audio Engineering Society, May 2015\. 
+[2] [Brecht De Man](/), [Matthew Boerum](http://www.mattboerum.com/), [Brett Leonard](http://www.blpaudio.com/), [Richard King](http://www.rkrecording.com/), [George Massenburg](http://www.massenburg.com/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Perceptual evaluation of music mixing practices](http://www.aes.org/e-lib/browse.cfm?elib=17659),” 138th Convention of the Audio Engineering Society, May 2015\. 
 
-<span id="ref3">[3]</span> [Brecht De Man](/) and [Joshua D. Reiss](http://www.eecs.qmul.ac.uk/~josh/), “[Analysis of peer reviews in music production](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/),” Journal on the Art of Record Production, Vol. 10, July 2015\.
+<span id="ref3">[3]</span> [Brecht De Man](/) and [Joshua D. Reiss](https://webspace.eecs.qmul.ac.uk/joshua.reiss/), “[Analysis of peer reviews in music production](http://arpjournal.com/analysis-of-peer-reviews-in-music-production/),” Journal on the Art of Record Production, Vol. 10, July 2015\.

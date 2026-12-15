@@ -1,4 +1,6 @@
 ---
+redirect_from:
+- /1/post/2015/02/getting-started-with-pythonthe-secret-santa-problem.html
 layout: post
 title: Getting started with Python/The Secret Santa problem
 date:   2015-02-14 13:57:01 +0200
@@ -27,7 +29,7 @@ There's also [this](http://xkcd.com/413/) comic (sadly 'import soul' doesn't n
 Also related to xkcd, there is a [Python library](https://pypi.python.org/pypi/xkcd/) to access and retrieve links to comics from xkcd.com.  
 
 Back to the Secret Valentine/Secret Santa problem.   
-To be precise, I have used Python before but never beyond introductory exercises, [Software Carpentry](http://software-carpentry.org) workshops, maintaining and debugging scripts from [The Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk) (an online multitrack audio repository with semantic database that I recently launched), modelling the navigation system for a robot (modded [Roomba](http://www.irobot.com/For-the-Home/Vacuum-Cleaning/Roomba.aspx)) I helped develop as an undergraduate - I’m told one of them is known as ‘BDM’ and still happily driving around in [IBCN](https://www.ibcn.intec.ugent.be)'s wireless lab at [UGent](https://www.ibcn.intec.ugent.be).   
+To be precise, I have used Python before but never beyond introductory exercises, [Software Carpentry](http://software-carpentry.org) workshops, maintaining and debugging scripts from [The Open Multitrack Testbed](http://multitrack.eecs.qmul.ac.uk) (an online multitrack audio repository with semantic database that I recently launched), modelling the navigation system for a robot (modded Roomba) I helped develop as an undergraduate - I’m told one of them is known as ‘BDM’ and still happily driving around in IBCN's wireless lab at [UGent](https://www.ugent.be/).   
 
 ![Valentine preparations](/images/blog/2015/02/valentine-preparation.jpg)
 

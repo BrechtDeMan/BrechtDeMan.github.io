@@ -17,7 +17,7 @@ _Reverb is an important mixing tool, but one that lacks a standardised parameter
 We present a framework to gather subjective assessments of the use of reverb in mixing. A number of different mixes are compared side by side in a multiple stimulus listening test, with rating scale and free-field comment boxes. Using both manual annotation and natural language processing, we establish relations between descriptive terms ('roomy', 'warm', 'church') and the corresponding low-level parameters and audio features.   
 This is illustrated using over two thousand 'mix reviews' from experiments at six different educational institutions, where up to ten different mixes for each song were perceptually evaluated using this system. _  
 
-The perceptual evaluation tool developed for this purpose, the [Web Audio Evaluation Tool](https://code.soundsoftware.ac.uk/projects/webaudioevaluationtool/), is available to the public and feedback is most welcome. 
+The perceptual evaluation tool developed for this purpose, the [Web Audio Evaluation Tool](https://github.com/BrechtDeMan/WebAudioEvaluationTool), is available to the public and feedback is most welcome. 
 
 ![WAET interface](/images/blog/2016/02/WAET-interface.jpeg)
 

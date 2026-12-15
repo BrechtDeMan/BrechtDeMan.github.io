@@ -15,7 +15,7 @@ It's somewhat similar to 'track changes' functionality in Microsoft Word or Goog
 
 If the document's structure is modular (which I highly recommend), including or inputting parts, chapters, or sections, you will need to 'flatten' the document, i.e. merge all parts into one big .tex file. 
 
-First, go to the old version of the document on source control (you do use source control, right?). There, run [this Perl script](http://ctan.triasinformatica.nl/support/latexpand/latexpand) ([other, similar tools exist](https://tex.stackexchange.com/questions/21838/replace-inputfilex-by-the-content-of-filex-automatically)) on the root document as follows:
+First, go to the old version of the document on source control (you do use source control, right?). There, run [this Perl script](https://ctan.org/pkg/latexpand) ([other, similar tools exist](https://tex.stackexchange.com/questions/21838/replace-inputfilex-by-the-content-of-filex-automatically)) on the root document as follows:
 
 {% highlight bash %}
 perl latexpand.pl Thesis.tex > Thesis-old-flat.tex
